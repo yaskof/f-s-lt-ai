@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Fısıltı Abla - Dedikodu AI",
+  "description": "Mahallenin en güncel dedikodularını Fisilti Abla'dan dinleyin! Gerçek zamanlı sesli sohbet ve tepkisel mizacıyla sizi şaşırtacak bir dedikodu deneyimi.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
